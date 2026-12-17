@@ -18,4 +18,4 @@ Focused on data analysis, machine learning fundamentals, and AI-powered automati
 
 ### Connect
 - **Email:** sawsanzabenn.work@gmail.com
-- **LinkedIn:** [Sawsan Zaben](ضعِ رابط اللينكدإن هون)
+- **LinkedIn:** [Sawsan Zaben](https://www.linkedin.com/in/sawsan-zaben-4a6951331/)
